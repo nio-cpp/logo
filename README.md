@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-The logo of nio. These files are generated, the generator lives in [nio-cpp/logo-build](https://github.com/nio-cpp/logo-build).
+The logo of nio. These files are generated.
 
 | Directory | What is there |
 |---|---|
